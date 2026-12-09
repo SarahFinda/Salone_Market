@@ -4,21 +4,21 @@ Shop local. Shop trusted.
 
 Salone Market is a mobile marketplace that connects customers in Freetown, Sierra Leone, with trusted local sellers.
 
-*TECH307 Mobile Commerce Systems Final Group Project*
-*Limkokwing University of Creative Technology, Sierra Leone*
-*Lecturer: Mr Augustine F. Ngobie | December 2026*
+TECH307 Mobile Commerce Systems Final Group Project
+Limkokwing University of Creative Technology, Sierra Leone
+Lecturer: Mr Augustine F. Ngobie | December 2026
 
 ---
 
 ## 1. Team Members
 
-| Name | Student ID | Role 
-|---|---|---|
-| [Name] | [ID] | [Role] |
-| [Name] | [ID] | [Role] |
-| [Name] | [ID] | [Role] |
-| [Name] | [ID] | [Role] |
-| [Name] | [ID] | [Role] |
+ Name | Student ID
+ 1 Mariam Dolly  Mans-Khanu  905006011 
+ 2 Sarah Finda Squre 905005550  
+ 3 Andrew John Dyfan 905005589  
+ 4 Edward Bangura 905005249   
+ 5 Mohamed Benjamin Bangura 905005880 
+
 
 ## 2. About the Project
 
@@ -26,25 +26,25 @@ Many small businesses in Freetown sell only through market stalls and WhatsApp. 
 
 ## 3. Main Features
 
-| User | What they can do |
-|---|---|
-| Customer | Sign up, browse and search products, add to cart, pay, get a receipt, view orders, leave reviews |
-| Seller | Add products with photos, set prices and stock, manage orders |
-| Admin | Approve sellers, manage orders, view statistics |
+ User What they can do 
+
+Customer - Sign up, browse and search products, add to cart, pay, get a receipt, view orders, leave reviews 
+Seller - Add products with photos, set prices and stock, manage orders 
+Admin - Approve sellers, manage orders, view statistics 
 
 ## 4. Tools Used
 
-| Part | Tool |
-|---|---|
-| Mobile app | FlutterFlow |
-| Login, database and storage | Supabase |
-| Payment | PayPal sandbox (test mode) and cash on delivery |
+ Part  Tool 
+
+ Mobile app FlutterFlow 
+ Login, database and storage  Supabase 
+ Payment  PayPal sandbox (test mode) and cash on delivery 
 
 ## 5. Repository Contents
 
-| File | Description |
-|---|---|
-| `README.md` | Project overview (this page) |
+ File  Description 
+
+ `README.md` | Project overview (this page) 
 | `salone_market_supabase_schema.sql` | Database tables, security rules and checkout |
 | `salone_market_roles_update.sql` | Admin, seller and customer roles |
 | `Salone_Market_Final_Project_Report.docx` | Full project report |
