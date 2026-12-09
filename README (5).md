@@ -14,7 +14,7 @@ Lecturer: Mr Augustine F. Ngobie | December 2026
 
  Name | Student ID
  
- 1 Mariam Dolly  Mans-Khanu  905006011 
+ 1 Mariam Dolly  Mans-Khanu 905006011 
  2 Sarah Finda Squre 905005550  
  3 Andrew John Dyfan 905005589  
  4 Edward Bangura 905005249   
